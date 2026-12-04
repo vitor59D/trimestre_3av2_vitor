@@ -319,4 +319,3 @@ programa {
 			escreva("Carrinho vazio. Compra cancelada.\n")
 		}
 	}
-}
